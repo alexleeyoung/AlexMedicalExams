@@ -1,0 +1,605 @@
+/* Start Main Rules */ 
+
+* {
+    margin: 0px; 
+    padding: 0px; 
+    font-family: 'Poppins', sans-serif;
+
+
+}
+
+body {
+    background-color: #595478FF; 
+    overflow-y: scroll;
+   
+    
+  
+}
+
+.container {
+    padding-left: 15px; 
+    padding-right: 15px; 
+    margin: 0px auto ; 
+    background-color: red; 
+}
+
+@media (min-width: 768px){
+    .container {
+        width: 750px; 
+    }
+}
+
+@media (min-width: 992px){
+    .container {
+        width: 970px; 
+    }
+}
+
+@media (min-width: 1200px){
+    .container {
+        width: 1170px; 
+    }
+}
+
+/* End Main Rules */ 
+/* Start Intro */
+.intro {
+    height: 100vh; 
+    background-color: #161616;
+    color: #fff;
+    position: fixed; 
+    width: 100%;
+    z-index: 999;
+    transition: ease-in-out 0.5s; 
+   
+    
+}
+
+.logos-header {
+ 
+  width: 100%; 
+  text-align: center;
+}
+
+.logos {
+    display: inline-block;
+    position: relative;
+    bottom: -20px;
+    opacity: 0;
+    transition: ease-in-out 0.5s; 
+    text-transform: capitalize;
+    font-size: 25px;/* 
+    font-family: 'Dancing Script', cursive; */
+    font-weight: 200;
+    margin-top:20px
+    
+}
+
+.logos:first-child{
+    font-weight: bold;
+    font-size:40px;
+   
+}
+
+.logos.active {
+    bottom: 0; 
+    opacity: 1;
+    transition: ease-in-out 0.5s; 
+}
+
+.logos.fade {
+    bottom: 150px; 
+    opacity: 0;
+    transition: ease-in-out 0.5s; 
+}
+
+.intro.up {
+    opacity:0;
+    transition: ease-in-out 1s;
+   
+}
+.intro.none {
+    display: none;
+}
+
+/* bike */ 
+
+.svg {
+    background-color: #161616;
+    text-align: center;
+   
+}
+
+.svg svg {
+    background-color: #161616;
+   
+}
+
+#head {
+    animation: head 0.8s infinite linear alternate; 
+}
+
+@keyframes head {
+    from {
+        transform: translateY(0px);
+    }
+
+    to {
+        transform: translateY(20px);
+    }
+}
+
+#body {
+    animation: body 0.8s infinite linear alternate; 
+    transform-origin: bottom;
+    transform-box: fill-box;
+}
+
+@keyframes body {
+    from {
+        transform: translateY(0px);
+    }
+
+    to {
+        transform: translateY(30px);
+    }
+}
+
+#first-w{
+    animation: weel 0.7s infinite linear alternate; 
+    
+}
+
+@keyframes weel {
+    from {
+        transform: translateY(0px);
+    }
+
+    to {
+        transform: translateY(25px);
+    }
+}
+
+#second-w {
+    animation: sweel 0.7s infinite linear alternate; 
+    
+}
+
+@keyframes sweel {
+    from {
+        transform: translateY(0px);
+    }
+
+    to {
+        transform: translateY(45px);
+    }
+}
+
+
+
+/* End Intro */ 
+
+/* **************************main page ************/ 
+
+button:focus {
+    outline: none;
+}
+
+/* strat button */
+
+.start-btn {
+
+    position: absolute; 
+    top: 50%; 
+    left: 50%; 
+    transform: translate(-50%,-50%);
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    
+}
+
+.start-btn > button {
+    padding: 15px 30px; 
+    font-size: 25px; 
+    border-radius: 10px;
+    border: none; 
+    text-transform: capitalize;
+    cursor: pointer;
+    color: #000;
+    transition: ease-in-out 0.3s;
+    outline: none;
+    background-color: #d43b5c;
+    color: #fff;
+    border:1px solid  transparent; 
+}
+
+.start-btn > button:hover {
+    background-color: #fff;
+    color: #dc3d4d; 
+    border-color: #dc3d4d ;
+}
+
+
+/* End button */
+/* Start info box */ 
+.info-box {
+    position: absolute;
+    top:50%; 
+    left: 50%; 
+    transform: translate(-50%,-50%) scale(0.9);
+    background-color: #fff; 
+    width: 540px; 
+    border-radius: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    opacity: 0;
+    pointer-events: none;
+    transition: .3s ease;
+
+    
+
+}
+
+
+
+.info-title {
+    margin:5px 0px;
+    padding: 20px;
+    font-size: 20px; 
+    font-weight: bold;
+    text-transform: capitalize;
+
+    }
+
+.info-list {
+    padding: 15px 30px; 
+    list-style: none;
+    margin: 0px;
+}
+.info-list .info{
+    margin: 8px 0px; 
+    font-size: 18px;
+    text-transform: capitalize;
+}
+
+.info-list .info span {
+    font-weight: bold;
+    color: #007bff
+}
+.buttons {
+    height: 60px; 
+    display: flex;
+    padding: 0px 30px; 
+    align-items: center;
+    justify-content: flex-end;
+    border-top: 1px solid lightgrey
+}
+.buttons button {
+    padding:10px 20px; 
+    margin-left: 10px; 
+    cursor: pointer;
+    background-color: transparent;
+    text-transform: capitalize;
+    border: none; 
+    outline: none ;
+    border-radius: 5px;
+    font-size: 17px; 
+    color: #007bff;
+    border: 1px solid #595478FF; 
+    transition: all 0.3s ease-in-out;
+    
+
+
+}
+
+
+.bottons button.quite {
+    background-color: transparent;
+    color: #007bff
+}
+.buttons button.restart {
+    background-color: #595478FF; 
+    color: #fff;
+}
+
+.buttons button:hover {
+    background-color: #bbb;
+    color: #595478FF;
+    
+
+}
+/* End info box */ 
+/* start quize box */ 
+.quize-box {
+    
+    position: absolute;
+    left: 50%; 
+    top: 50%;
+     margin-top: 70px;
+    
+    transform: translate(-50%, -50%) scale(0.9);
+    background-color: #fff; 
+    width: 550px; 
+    border-radius: 5px;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+   
+}
+
+.quize-box .header-box {
+    position: relative;
+    z-index: 99;
+    height: 70px; 
+    display: flex; 
+    padding:0px 30px; 
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 3px 5px 1px rgba(0,0,0,0.1);
+}
+
+.header-box .title {
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.header-box .timer {
+    display: flex;
+    width: 145px; 
+    justify-content: space-between;
+    box-sizing: border-box;
+    background-color:#cce5ff; 
+    padding: 0px 8px;
+    border-radius: 5px;
+    height: 45px; 
+    align-items: center;
+    text-transform: capitalize;
+    border: 1px solid #b8daff; 
+    font-weight: bold;
+    user-select: none;
+
+}
+.header-box .timer .time-sec {
+    background-color: #343a40; 
+    padding: 10px 10px; 
+    color: #fff; 
+    border-radius: 4px;
+    user-select: none;
+}
+
+.header-box .time-line{
+    position: absolute; 
+    bottom:-7px; 
+    height: 5px; 
+    background-color:#dc3d4d; 
+    
+    left:0px;
+}
+
+   /* section*/ 
+
+.quize-box .section-box {
+    padding:15px 20px;
+}
+
+.section-box .que-text {
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: capitalize;
+
+}
+
+
+.section-box .option-list {
+    padding: 20px 0px;
+}
+
+.section-box .option-list .option {
+    padding: 8px 15px; 
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border:1px solid #84c5fe; 
+    background-color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s ease;
+    align-items: center;
+    text-transform: capitalize;
+}
+
+@media(max-width:991px){
+    .section-box .que-text {
+        font-size: 16px;
+    }
+    .section-box .option-list .option {
+        font-size: 15px;
+    }
+}
+
+.section-box .option-list .option:hover {
+    background-color:  #cce5ff;
+    color: #004085; 
+    border-color: #b8daff;
+}
+
+.section-box .option-list .option .icon {
+    height:25px; 
+    width: 25px; 
+    border: 2px solid transparent; 
+    border-radius: 50%;
+    text-align: center;
+    line-height: 23px;
+    font-size: 13px; 
+}
+
+.option-list .option .icon.tick {
+    border-color: #23903c; 
+    color: #23903c; 
+    background-color: #d4edda;
+}
+
+.option-list .option .icon.cross {
+    color : #a42834; 
+    background-color: #f8d7da; 
+    border-color : #a42834;
+}
+
+.option-list .option.correct{
+    color : #fff; 
+    background-color: #007804; 
+    border-color : #c3e6cb;
+    font-weight: bold;
+}
+
+.option-list .option.incorrect{
+    color : #721c24; 
+    background-color: #f8d7da; 
+    border-color : #f5c6cb;
+}
+.option-list .option.disabled{
+    pointer-events: none;
+}
+
+
+    /* footer box */ 
+    .footer-box {
+        height: 60px; 
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0px 30px;
+        
+    }
+
+    .footer-box .total-que span {
+        display: flex;
+        user-select: none;
+    }
+
+    .footer-box .total-que span p {
+        padding: 0px 5px; 
+    }
+
+    .footer-box .new-btn {
+        display: none;
+        height:40px; 
+        padding:0px 30px; 
+        font-size: 18px; 
+        font-weight: bold;
+        outline: none; 
+        border: 1px solid #595478FF; 
+        border-radius: 6px;
+        text-transform: capitalize;
+        cursor: pointer;
+        color: #fff; 
+        background-color: #595478FF;
+        transition: 0.3 ease;
+        border: 1px solid transparent; 
+
+    }
+
+    .footer-box .new-btn:hover {
+        color: #595478FF; 
+        border : #595478FF;
+        background-color: #bbb;
+   
+
+    }
+
+/* End quize box */ 
+
+/* Start resault */ 
+
+.result-box {
+    position: absolute;
+    top: 50%; 
+    left: 50%; 
+    transform: translate(-50%, -50%) scale(0.9); 
+    width: 450px; 
+    padding: 25px 30px; 
+    box-sizing: border-box;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    align-items: center;
+    justify-content: space-between;
+
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s all ease;
+
+
+}
+
+.result-box .icon {
+    font-size: 100px; 
+    margin-bottom: 10px; 
+    color: #007bff;
+}
+
+.result-box .complete-test {
+    font-size: 20px; 
+    font-weight: bold;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+}
+
+.result-box .score-text span {
+    display: flex;
+    margin: 10px 0px; 
+    font-weight: bold;
+    font-size: 18px;
+    
+    
+}
+.result-box .score-text span p {
+    font-weight: bold;
+    color: #004085; 
+    padding: 0px 4px; 
+}
+.result-box .buttons {
+    margin-top: 20px;
+    border: none;
+}
+/* End resault */ 
+
+/* active class */ 
+
+.active-box {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+@media (max-width:650px){
+    .info-box, 
+    .quize-box, 
+    .result-box {
+        width: 100%; 
+        overflow-x: hidden;
+    }
+}
+
+
+/*Start latest modificatioin about que_img*/
+
+
+.quee-img {
+    width: 30%; 
+    margin: 0px auto ; 
+}
+.quee-img > img {
+    width: 100%; 
+}
+
+
+
+
+
+/*End latest modificatioin about que_img*/
+
+
+
+
